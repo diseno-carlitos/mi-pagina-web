@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Disallow: /p/426055/solusinya
